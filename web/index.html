@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Host telemetry · Fleet Console</title><link rel="stylesheet" href="/style.css">
+<script type="module" src="/console.js"></script></head>
+<body>
+<header><div class="mast"><span class="brand"><i aria-hidden="true"></i>Fleet Console</span>
+<span class="mode">Read-only demo</span></div></header>
+<main><div class="intro"><h1>Host telemetry</h1>
+<p id="summary">Loading inventory…</p></div>
+<noscript>Enable JavaScript to select a host and inspect its sample.</noscript>
+<div class="layout"><aside aria-labelledby="roster-title"><div class="grouphead"><h2 id="roster-title">Inventory snapshot</h2>
+<button id="sort" type="button" aria-label="Sort GPU temperature, coolest first" disabled>GPU °C ↓</button></div>
+<div id="roster"></div></aside>
+<section class="detail" aria-label="Host detail"><div id="detail"><h2>Select a host</h2>
+<p class="muted">Open a workstation to inspect a one-second telemetry sample.</p></div></section></div>
+<p class="foot">Fictional host data. Samples replay on demand.</p><p id="updates" class="sr" role="status"></p>
+</main></body></html>

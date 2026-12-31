@@ -1,0 +1,31 @@
+[
+  {
+    "id": "proof-press", "name": "Proof press", "role": "Proofing workstation", "connected": true,
+    "inventoryGpuC": 48,
+    "frames": [
+      {"ms": 0,    "cpuPct": 12, "gpuPct": 0, "gpuC": 46, "intakeC": 21},
+      {"ms": 250,  "cpuPct": 14, "gpuPct": 0, "gpuC": 48, "intakeC": 21},
+      {"ms": 500,  "cpuPct": 10, "gpuPct": 0, "gpuC": 47, "intakeC": 22},
+      {"ms": 750,  "cpuPct": 15, "gpuPct": 0, "gpuC": 46, "intakeC": 22},
+      {"ms": 1000, "cpuPct": 14, "gpuPct": 0, "gpuC": 47, "intakeC": 21}
+    ]
+  },
+  {
+    "id": "render-bay", "name": "Render bay", "role": "Batch rendering workstation", "connected": true,
+    "inventoryGpuC": 91,
+    "frames": [
+      {"ms": 0,    "cpuPct": 68, "gpuPct": 85,  "gpuC": 77,  "intakeC": null},
+      {"ms": 250,  "cpuPct": 74, "gpuPct": 94,  "gpuC": 83,  "intakeC": null},
+      {"ms": 500,  "cpuPct": 88, "gpuPct": 97,  "gpuC": 91,  "intakeC": null},
+      {"ms": 750,  "cpuPct": 84, "gpuPct": 100, "gpuC": 94,  "intakeC": null},
+      {"ms": 1000, "cpuPct": 76, "gpuPct": 94,  "gpuC": 89,  "intakeC": null},
+      {"ms": 1250, "cpuPct": 99, "gpuPct": 100, "gpuC": 103, "intakeC": 31}
+    ]
+  },
+  {
+    "id": "bindery", "name": "Bindery", "role": "Finishing workstation", "connected": false,
+    "inventoryGpuC": null,
+    "lastObservation": {"ageMinutes": 18, "gpuC": 52},
+    "frames": []
+  }
+]
